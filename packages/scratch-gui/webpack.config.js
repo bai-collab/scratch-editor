@@ -133,15 +133,15 @@ if (process.env.NODE_ENV === 'development' || process.env.WEBPACK_SERVE) {
         }))
         .addPlugin(new WebpackPwaManifest({
             publicPath: './',
-            name: 'Xcratch',
-            short_name: 'Xcratch',
+            name: '北園程式教室',
+            short_name: '程式教室',
             description: 'Extendable Scratch3 mod',
             background_color: '#ffffff',
             orientation: 'any',
             crossorigin: 'use-credentials',
             inject: true,
             ios: {
-                'apple-mobile-web-app-title': 'Xcratch',
+                'apple-mobile-web-app-title': '程式教室',
                 'apple-mobile-web-app-status-bar-style': 'default'
             },
             icons: [
@@ -230,7 +230,7 @@ const buildConfig = baseConfig.clone()
         ...commonHtmlWebpackPluginOptions,
         chunks: ['gui'],
         template: 'src/playground/index.ejs',
-        title: 'Scratch 3.0 GUI'
+        title: '北園程式教室'
     }))
     .addPlugin(new HtmlWebpackPlugin({
         ...commonHtmlWebpackPluginOptions,
